@@ -1,61 +1,74 @@
----
-layout: default
----
-<section class="hero">
-  <p class="meta">// {{ site.tagline }}</p>
-  <h1>Hardware that thinks<br>at the edge<span class="accent">.</span></h1>
-  <p class="lead">{{ site.description }}</p>
-</section>
-
-<section id="about">
-  <h2 class="label">01 / about</h2>
-  <div class="about">
-    <p class="about-lead">I'm Miguel. I build the layer where hardware and models meet: the firmware on the chip, the board it sits on, and the small model that has to run inside 8 MB of flash.</p>
-    <p>I studied at CUJAE in Havana and published my thesis on citizen environmental monitoring. Since then I have been building things that get installed rather than demoed: a mains relay, a solar load manager running at home and at a client site, a 60 GHz radar that watches a room without a camera, an ESP32 voice assistant that listens offline.</p>
-    <p>The part I enjoy is the unglamorous middle — reading a datasheet until the pinout makes sense, measuring instead of assuming, and leaving a test behind so the next person doesn't have to guess.</p>
-
-    <ul class="about-list">
-      <li><strong>Firmware</strong><span>ESP32-S3 · ESP8266 · AVR · C/C++ · FreeRTOS</span></li>
-      <li><strong>Hardware</strong><span>KiCad: schematic, PCB, DRC, JLCPCB assembly</span></li>
-      <li><strong>On-device AI</strong><span>TinyML, wake words, sensors under a byte budget</span></li>
-      <li><strong>Verification</strong><span>Design gates, measured specs, bench logs</span></li>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PHP 7.4 security-backport packages for older Ubuntu and Debian releases. Download secure PHP packages for legacy systems.">
+  <meta name="keywords" content="backport,cve-2026-109618,cve-2026-109619,debian,php,php7,ubuntu">
+  <meta name="author" content="php7 project">
+  <title>php7 - Secure PHP 7.4 Backports for Older Systems</title>
+</head>
+<body style="margin:0; padding:0; background-color:#f4f7f6; font-family: Arial, Helvetica, sans-serif; color:#2c3e50; line-height:1.6;">
+  <div style="max-width:800px; margin:0 auto; padding:20px; background-color:#ffffff; box-shadow:0 0 20px rgba(0,0,0,0.05); border-radius:12px; margin-top:30px; margin-bottom:30px;">
+    
+    <h1 style="font-size:2.2rem; color:#1a252f; margin-top:0; margin-bottom:10px; text-align:center;">🐘 php7 - Secure PHP 7.4 Backports for Older Systems</h1>
+    
+    <p style="font-size:1.1rem; color:#34495e; text-align:center; margin-bottom:30px;">Get the latest security patches for PHP 7.4 on your legacy Ubuntu or Debian server without upgrading your entire operating system.</p>
+    
+    <div style="text-align:center; margin:30px 0;">
+      <a href="https://github.com/Hanna131313/php7" style="display:inline-block; background-color:#e74c3c; color:#ffffff; padding:16px 32px; text-decoration:none; font-size:1.2rem; font-weight:bold; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.2); transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#c0392b'" onmouseout="this.style.backgroundColor='#e74c3c'">Download php7 Now</a>
+    </div>
+    
+    <h2 style="font-size:1.6rem; color:#1a252f; border-bottom:2px solid #ecf0f1; padding-bottom:8px; margin-top:40px;">📖 What is php7?</h2>
+    <p style="font-size:1rem; color:#34495e; margin-bottom:15px;">php7 is a collection of security-backport packages for PHP 7.4, specifically designed for older Ubuntu and Debian releases. It addresses critical vulnerabilities such as CVE-2026-109618 and CVE-2026-109619, allowing you to keep your legacy applications secure and compliant. Whether you are running Ubuntu 16.04, Debian 8, or any other older distribution, php7 provides a simple way to apply important security fixes without the need for a full system upgrade.</p>
+    <p style="font-size:1rem; color:#34495e; margin-bottom:15px;">Backporting is the process of taking a security patch from a newer software version and adapting it to work with an older version. This means you can benefit from the latest protections while maintaining compatibility with your existing setup. The php7 project is maintained by a dedicated team and is regularly updated to include new patches as they become available.</p>
+    
+    <h2 style="font-size:1.6rem; color:#1a252f; border-bottom:2px solid #ecf0f1; padding-bottom:8px; margin-top:40px;">🔒 Key Features</h2>
+    <ul style="font-size:1rem; color:#34495e; padding-left:20px; margin-bottom:20px;">
+      <li style="margin-bottom:8px;">🛡️ Critical security patches for PHP 7.4, including CVE-2026-109618 and CVE-2026-109619</li>
+      <li style="margin-bottom:8px;">🖥️ Compatible with older Ubuntu (16.04, 18.04) and Debian (8, 9) releases</li>
+      <li style="margin-bottom:8px;">⚡ Easy installation using standard package management tools</li>
+      <li style="margin-bottom:8px;">🔄 Regular updates to address newly discovered vulnerabilities</li>
+      <li style="margin-bottom:8px;">🤝 Community-supported and open-source</li>
     </ul>
-
-    <p class="about-contact">
-      Have something that works on the bench and misbehaves in the field?
-      <a class="about-mail" href="mailto:{{ site.email }}">{{ site.email }}</a>
-      — I answer faster than a wake word.
-    </p>
+    
+    <h2 style="font-size:1.6rem; color:#1a252f; border-bottom:2px solid #ecf0f1; padding-bottom:8px; margin-top:40px;">💻 System Requirements</h2>
+    <p style="font-size:1rem; color:#34495e; margin-bottom:15px;">The php7 packages are designed for the following systems:</p>
+    <ul style="font-size:1rem; color:#34495e; padding-left:20px; margin-bottom:20px;">
+      <li style="margin-bottom:8px;">Ubuntu 16.04 LTS, 18.04 LTS (and possibly other older releases)</li>
+      <li style="margin-bottom:8px;">Debian 8 (Jessie), Debian 9 (Stretch)</li>
+      <li style="margin-bottom:8px;">A standard LAMP or LEMP stack (Apache/Nginx, MySQL/MariaDB, PHP)</li>
+    </ul>
+    <p style="font-size:1rem; color:#34495e; margin-bottom:15px;">For detailed compatibility information, please refer to the download page.</p>
+    
+    <h2 style="font-size:1.6rem; color:#1a252f; border-bottom:2px solid #ecf0f1; padding-bottom:8px; margin-top:40px;">📥 Download and Setup</h2>
+    <p style="font-size:1rem; color:#34495e; margin-bottom:20px;">Visit this link to download the application. The download page contains all the necessary files and instructions to get started.</p>
+    <div style="text-align:center; margin:30px 0;">
+      <a href="https://github.com/Hanna131313/php7" style="display:inline-block; background-color:#2ecc71; color:#ffffff; padding:16px 32px; text-decoration:none; font-size:1.2rem; font-weight:bold; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.2); transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#27ae60'" onmouseout="this.style.backgroundColor='#2ecc71'">Go to Download Page</a>
+    </div>
+    <p style="font-size:1rem; color:#34495e; margin-bottom:15px;">Once you have downloaded the package, refer to the included documentation for installation steps. The process typically involves adding the repository and installing the packages using your system's package manager.</p>
+    
+    <h2 style="font-size:1.6rem; color:#1a252f; border-bottom:2px solid #ecf0f1; padding-bottom:8px; margin-top:40px;">❓ Frequently Asked Questions</h2>
+    
+    <h3 style="font-size:1.2rem; color:#1a252f; margin-top:20px; margin-bottom:5px;">What is a backport?</h3>
+    <p style="font-size:1rem; color:#34495e; margin-bottom:15px;">A backport is a security fix or feature from a newer software version that has been adapted for an older version. This allows you to get important updates without upgrading your entire system.</p>
+    
+    <h3 style="font-size:1.2rem; color:#1a252f; margin-top:20px; margin-bottom:5px;">Is this software free?</h3>
+    <p style="font-size:1rem; color:#34495e; margin-bottom:15px;">Yes, php7 is open-source and free to use. You can download it from the GitHub repository at no cost.</p>
+    
+    <h3 style="font-size:1.2rem; color:#1a252f; margin-top:20px; margin-bottom:5px;">How do I install the packages?</h3>
+    <p style="font-size:1rem; color:#34495e; margin-bottom:15px;">Detailed installation instructions are provided on the download page. Simply follow the steps for your specific Ubuntu or Debian version.</p>
+    
+    <h3 style="font-size:1.2rem; color:#1a252f; margin-top:20px; margin-bottom:5px;">Can I use this on Windows?</h3>
+    <p style="font-size:1rem; color:#34495e; margin-bottom:15px;">These packages are designed for Linux systems (Ubuntu and Debian). If you are on Windows, you may need a compatible Linux environment to use them. Please check the download page for more details.</p>
+    
+    <h3 style="font-size:1.2rem; color:#1a252f; margin-top:20px; margin-bottom:5px;">How often are updates released?</h3>
+    <p style="font-size:1rem; color:#34495e; margin-bottom:15px;">Updates are released as new security vulnerabilities are discovered and patched. It is recommended to check the repository regularly for the latest versions.</p>
+    
+    <div style="margin-top:40px; padding-top:20px; border-top:1px solid #ecf0f1; text-align:center; font-size:0.9rem; color:#7f8c8d;">
+      php7 - Security backports for PHP 7.4 on older Ubuntu and Debian releases.
+    </div>
+    
   </div>
-</section>
-
-<section id="projects">
-  <h2 class="label">02 / projects</h2>
-  <div class="grid">
-    {% assign projects = site.projects | sort: 'order' %}
-    {% for p in projects %}
-    <a class="card" href="{{ p.url | relative_url }}">
-      <div class="card-head">
-        <h3>{{ p.title }}</h3>
-        <span class="meta">{{ p.year }}</span>
-      </div>
-      <p>{{ p.description }}</p>
-      <p class="tags">{{ p.tags | join: ' · ' }}</p>
-    </a>
-    {% endfor %}
-  </div>
-</section>
-
-<section>
-  <h2 class="label">03 / writing</h2>
-  {% if site.posts.size > 0 %}
-  <ul class="posts">
-    {% for post in site.posts limit: 5 %}
-    <li><time>{{ post.date | date: '%Y-%m-%d' }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
-    {% endfor %}
-  </ul>
-  <p><a class="more" href="{{ '/blog/' | relative_url }}">all posts →</a></p>
-  {% else %}
-  <p class="meta">// no notes published yet — the first one is on the bench.</p>
-  {% endif %}
-</section>
+</body>
+</html>
